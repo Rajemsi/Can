@@ -46,7 +46,7 @@ const musteriler = {
   "45": { isim: "Hasan Gazi Erden", iban: "TR61 0015 7000 0000 0153 4571 91" },
   "46": { isim: "Gürkan Özdoğan", iban: "TR710006400000112480507078" },
   "47": { isim: "Serhat Gülsuyu", iban: "TR41 0015 7000 0000 0088 8010 37" },
-  "48": { isim: "", iban: "" },
+  "48": { isim: "Faik Şimşek", iban: "TR52 0001 5001 5800 7299 0882 77" },
   "49": { isim: "", iban: "" },
   "50": { isim: "", iban: "" },
   "51": { isim: "", iban: "" },
